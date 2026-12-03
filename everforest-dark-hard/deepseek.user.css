@@ -1,10 +1,12 @@
 /* ==UserStyle==
 @name           Deepseek Everforest Dark Hard
-@namespace      github.com/conspiracytheory7645/userstyles/everforest-dark-hard/deepseek
+@namespace      https://github.com/conspiracytheory7645/userstyles/everforest-dark-hard/deepseek.user.css
 @version        1.0.0
-@description    An Everforest Dark Hard theme for DeepSeek.
+@description    An Everforest Dark Hard userstyle for DeepSeek Chat. Everforest is a soothing forest-inspired colorscheme created by sainnhe. This userstyle is based the hard variant/flavor of the everforest theme. View the color scheme at https://github.com/sainnhe/everforest
 @author         conspiracytheory7645
 @license        MIT
+@updateURL      https://raw.githubusercontent.com/conspiracytheory7645/userstyles/main/everforest-dark-hard/deepseek.user.css
+@downloadURL    https://raw.githubusercontent.com/conspiracytheory7645/userstyles/main/everforest-dark-hard/deepseek.user.css
 ==/UserStyle== */
 @-moz-document url-prefix("https://chat.deepseek.com/") {
     :root {
