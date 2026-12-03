@@ -1,0 +1,104 @@
+/* ==UserStyle==
+@name           Deepseek Everforest Dark Hard
+@namespace      github.com/conspiracytheory7645/userstyles/everforest-dark-hard/deepseek
+@version        1.0.0
+@description    An Everforest Dark Hard theme for DeepSeek.
+@author         conspiracytheory7645
+@license        MIT
+==/UserStyle== */
+@-moz-document url-prefix("https://chat.deepseek.com/") {
+    :root {
+        --everforest-bg-dim: #1e2326;
+        --everforest-bg-0: #272e33;
+        --everforest-bg-1: #2e383c;
+        --everforest-bg-2: #374145;
+        --everforest-fg-0: #d3c6aa;
+        --everforest-red: #e67e80;
+        --everforest-green: #a7c080;
+        --everforest-blue: #7fbbb3;
+        --everforest-yellow: #dbbc7f;
+        --everforest-orange: #e69875;
+        --everforest-grey-0: #2e383c;
+        --everforest-grey-2: #9da9a0;
+    }
+
+    body {
+        font-family: "IBM Plex Sans" !important;
+        background-color: var(--everforest-bg-0) !important;
+        --dsw-static-neutral-bluish-00: var(--everforest-bg-0);
+        --dsw-static-neutral-bluish-50: var(--everforest-bg-0);
+        --dsw-static-deepseek-100: var(--everforest-bg-1);
+        --dsw-static-deepseek-300: var(--everforest-green);
+        --dsw-static-deepseek-500: var(--everforest-green);
+        --dsw-static-deepseek-50: var(--everforest-bg-1);
+        --dsw-alias-interactive-bg-hover: var(--everforest-bg-2);
+        --dsw-static-neutral-bluish-75: var(--everforest-blue);
+        --dsw-static-neutral-bluish-100: var(--everforest-bg-1);
+        --dsw-static-neutral-bluish-1000: var(--everforest-fg-0);
+        --dsw-static-neutral-300: var(--everforest-grey-0);
+        --dsw-static-neutral-bluish-700: var(--everforest-grey-2);
+        --dsw-static-neutral-200: var(--everforest-grey-0);
+        --dsw-static-deepseek-450: var(--everforest-blue);
+    }
+
+    div[tabindex="0"]:has(> .ds-icon):has(> .ds-focus-ring):hover {
+        border: 1px solid var(--everforest-yellow);
+        box-shadow: none !important;
+    }
+
+    div[tabindex="0"]:has(> .ds-icon):has(> .ds-focus-ring) {
+        box-shadow: none;
+        border: 1.5px solid var(--everforest-bg-2);
+    }
+
+    @media (hover: hover) {
+        a[tabindex="0"]:has(> .ds-focus-ring):not(.b64fb9ae):hover {
+            color: var(--everforest-bg-dim);
+        }
+    }
+
+    a[tabindex="0"]:has(> .ds-focus-ring).b64fb9ae {
+        background-color: var(--everforest-green);
+        color: var(--everforest-bg-dim);
+    }
+
+    .ds-markdown-cite {
+        background-color: var(--everforest-bg-1) !important;
+        color: var(--everforest-fg-0) !important;
+    }
+
+    div:has(> div[tabindex="0"][role="button"].ds-button--icon) {
+        background: none !important;
+    }
+
+    .ds-icon {
+        color: var(--everforest-yellow) !important;
+    }
+
+    .ds-lottie-toggle-icon svg path[stroke] {
+        stroke: var(--everforest-green);
+    }
+
+    ::selection {
+        background-color: var(--everforest-red);
+        color: var(--everforest-bg-dim);
+    }
+
+    div.focused:has(textarea[placeholder="Message DeepSeek"]) {
+        background-color: var(--everforest-bg-0) !important;
+        border: 1px solid var(--everforest-orange) !important;
+    }
+
+    div:has(clipPath > rect[transform="translate(0.163086 1.75)"]) {
+        border-right: 1px solid var(--everforest-bg-1);
+    }
+
+    div:has(+div.ds-scroll-area--enabled) {
+        background-color: var(--everforest-bg-0) !important;
+    }
+
+    .ds-markdown,
+    table {
+        font-family: "IBM Plex Sans" !important;
+    }
+}
