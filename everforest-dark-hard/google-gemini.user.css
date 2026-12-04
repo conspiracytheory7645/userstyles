@@ -1,0 +1,220 @@
+/* ==UserStyle==
+@name           Google Gemini Everforest Dark Hard
+@namespace      https://github.com/conspiracytheory7645/userstyles/everforest-dark-hard/google-gemini.user.css
+@version        1.0.0
+@description    An Everforest Dark Hard userstyle for Google Gemini Chat Website. Everforest is a soothing forest-inspired colorscheme created by sainnhe. This userstyle is based the hard variant/flavor of the everforest theme. View the color scheme at https://github.com/sainnhe/everforest
+@author         conspiracytheory7645
+@license        MIT
+@updateURL      https://raw.githubusercontent.com/conspiracytheory7645/userstyles/main/everforest-dark-hard/google-gemini.user.css
+@downloadURL    https://raw.githubusercontent.com/conspiracytheory7645/userstyles/main/everforest-dark-hard/google-gemini.user.css
+==/UserStyle== */
+@-moz-document url-prefix("https://gemini.google.com") {
+    * {
+        background-image: none !important;
+        mask-image: none !important;
+    }
+    infinite-scroller[data-test-id="chat-history-container"] {
+        background-color: #272e33;
+        color: #d3c6aa !important;
+    }
+
+    span {
+        color: #d3c6aa;
+    }
+
+    fieldset.input-area-fieldset {
+        background-color: #272e33;
+        color: #d3c6aa;
+        border: 1px solid #272e33;
+    }
+
+    fieldset.input-area-fieldset:focus-within {
+        border: 1px solid #e69875;
+    }
+
+    ::selection {
+        background-color: #e67e80;
+        color: #1e2326;
+    }
+
+    div[data-test-id="overflow-container"] {
+        background-color: #272e33;
+    }
+
+    button.mat-ripple:enabled {
+        background-color: #a7c080;
+    }
+
+    span.gem-segmented-button-content span {
+        color: #1e2326;
+    }
+
+    input-container.hide-on-print {
+        background-color: #272e33;
+    }
+
+    span.trailing-text-container.gds-body-s.ng-star-inserted {
+        color: #1e2326;
+    }
+
+    mat-icon.mat-icon {
+        filter: brightness(0) saturate(100%) invert(76%) sepia(22%) saturate(522%) hue-rotate(42deg) brightness(95%) contrast(85%);
+    }
+
+    span.gemini-sidenav-text {
+        color: #a7c080;
+    }
+
+    a[data-test-id="side-nav-sparkle-button"] img.sparkle-image {
+        filter: brightness(0) saturate(100%) invert(76%) sepia(22%) saturate(522%) hue-rotate(42deg) brightness(95%) contrast(85%);
+    }
+
+    gem-menu.gem-menu {
+        background-color: #2e383c;
+    }
+
+    gem-menu-item.mat-mdc-tooltip-trigger div.menu-entry-with-badge > span {
+        color: #d3c6aa;
+    }
+
+    gem-nav-list-item a.mat-mdc-list-item:hover {
+        background-color: #374145;
+    }
+
+    gem-menu.ng-star-inserted {
+        background-color: #2e383c;
+    }
+
+    div.markdown p {
+        color: #d3c6aa;
+    }
+
+    code {
+        background-color: #2e383c;
+        color: #dbbc7f;
+    }
+
+    button.back-to-bottom-fab {
+        background-color: #2e383c;
+    }
+
+    button.back-to-bottom-fab:hover {
+        background-color: #2e383c;
+        border: 1px solid #a7c080;
+    }
+
+    div.base-ui-disable-scrollbar div {
+        background-color: #272e33;
+        color: #d3c6aa;
+    }
+
+    header {
+        background-color: #272e33;
+        color: #a7c080;
+    }
+
+    ul li {
+        background-color: #272e33;
+    }
+
+    a[aria-label="View all"] {
+        background-color: #2e383c;
+        border: 1px solid #2e383c;
+    }
+
+    a[aria-label="View all"]:hover {
+        border: 1px solid #a7c080;
+    }
+
+    span.user-query-bubble-with-background {
+        background-color: #2e383c;
+    }
+
+    h1,
+    h2,
+    h3 {
+        color: #a7c080;
+    }
+
+    .gem-nav-list-item.is-active {
+        background-color: #2e383c;
+    }
+
+    img.lm-icon-xl {
+        filter: brightness(0) saturate(100%) invert(76%) sepia(22%) saturate(522%) hue-rotate(42deg) brightness(95%) contrast(85%);
+    }
+
+    gem-icon-button[data-test-id="actions-menu-button"] button:hover {
+        background-color: #374145;
+        color: #a7c080;
+    }
+
+    chat-app.enable-lr26-markdown-styling {
+        background-color: #272e33;
+    }
+
+    gem-icon-button:hover {
+        background-color: #2e383c;
+    }
+
+    button.link-button {
+        color: #7fbbb3 !important;
+        text-decoration: underline;
+    }
+
+    li {
+        color: #d699b6;
+    }
+
+    div.elicitations-message {
+        color: #e69875;
+    }
+
+    button.elicitation-item {
+        background-color: #2e383c;
+        color: #d3c6aa;
+    }
+
+    div.table-footer span.mat-mdc-button-touch-target {
+        background-color: #272e33 !important;
+    }
+
+    div.container gem-menu {
+        background-color: #2e383c;
+        color: #d3c6aa;
+    }
+
+    button[data-test-id="luminous-expand-button"] span.mat-mdc-button-touch-target {
+        background-color: #374145;
+    }
+
+    span.query-mention-chip-icon {
+        filter: brightness(0) saturate(100%) invert(76%) sepia(22%) saturate(522%) hue-rotate(42deg) brightness(95%) contrast(85%);
+    }
+
+    hero-tile.ng-star-inserted > button.hero-card > div.card-label {
+        color: #dbbc7f;
+    }
+
+    a.hero-card div.card-label {
+        color: #dbbc7f;
+    }
+
+    div.empty-state-card {
+        background-color: #272e33;
+        border: 1px solid #a7c080;
+    }
+
+    p.empty-state-subtitle {
+        color: #a7c080;
+    }
+
+    gem-button.gem-button button {
+        background-color: #272e33;
+        color: #a7c080;
+    }
+
+    span.gem-button-content span {
+        color: #a7c080;
+    }
+}
